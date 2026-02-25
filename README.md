@@ -29,3 +29,4 @@ dart run flutter_launcher_icons
 
 Android launcher label is set to `ora tic` in `android/app/src/main/AndroidManifest.xml`.
 # ticktactoe
+# ticktactoe
